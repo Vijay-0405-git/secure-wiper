@@ -1,0 +1,6 @@
+com\securewiper\core\DatabaseManager.class
+com\securewiper\core\CertificateGenerator.class
+com\securewiper\App$1.class
+com\securewiper\core\DataWiper$ProgressCallback.class
+com\securewiper\core\DataWiper.class
+com\securewiper\App.class
